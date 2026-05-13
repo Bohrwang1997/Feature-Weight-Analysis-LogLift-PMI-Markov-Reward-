@@ -26,8 +26,8 @@ Your dataset must contain (or be mapped to) these logical fields:
 
 - `cust_id`: user/customer identifier
 - `event_time`: event timestamp (string or datetime-like; must be parseable)
-- `feature`: a categorical feature (e.g., “small category”)
-- `label`: a categorical label (e.g., “big category”)
+- `feature`: a categorical feature (e.g., “subclass”)
+- `label`: a categorical label (e.g., “category”)
 
 In the UI you map your real column names to:
 
